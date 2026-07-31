@@ -1,0 +1,62 @@
+# ---- Build output (M0: C ECU, M1: vsomeip/CommonAPI) ----
+build/
+*.o
+*.a
+*.so
+*.so.*
+*.elf
+*.bin
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.generated
+
+# ---- Python (M2: Kuksa providers, tooling) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# ---- Containers / orchestration (M3) ----
+.docker/
+*.tar
+volumes/
+
+# ---- Yocto / embedded (M4) — huge, never commit ----
+tmp/
+sstate-cache/
+downloads/
+build-*/
+*.wic
+*.wic.bmap
+*.rootfs.*
+bzImage
+vmlinux
+
+# ---- Captures & logs ----
+*.pcap
+*.pcapng
+*.log
+!docs/**/*.log
+
+# ---- Secrets (M5: cloud, MQTT, hawkBit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+!**/test-certs/**
+credentials.json
+token*.json
+
+# ---- Editor / OS ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
